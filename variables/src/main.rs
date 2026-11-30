@@ -80,14 +80,14 @@ fn learn_datatypes() {
 
     // Or If we want to reach a specific element, we use the indexes
     let first_element = tup.0;
-    println!("The value of the first element is {first_element}")
+    println!("The value of the first element is {first_element}");
 
     // Create an array
-    let my_array = [1,2,3,4,5];
+    let my_array = [1, 2, 3, 4, 5];
     // With explicit typing
-    let second_array : [i32;5] = [1,2,4,5,5]; // i32 is the type and 5 is the length
+    let second_array: [i32; 5] = [1, 2, 4, 5, 5]; // i32 is the type and 5 is the length
     // If we want to specify an array with one value repeated several times
-    let repeated_values : [i32;5] = [3;5];
+    let repeated_values: [i32; 5] = [3; 5];
 
     // To access elements in an array, we use indexing
     let first = repeated_values[1]; // Second element
