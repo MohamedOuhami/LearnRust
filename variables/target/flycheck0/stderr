@@ -1,4 +1,4 @@
     Checking variables v0.1.0 (D:\Learning\LearningRust\variables)
-error: could not compile `variables` (bin "variables" test) due to 1 previous error
-warning: build failed, waiting for other jobs to finish...
 error: could not compile `variables` (bin "variables") due to 1 previous error
+warning: build failed, waiting for other jobs to finish...
+error: could not compile `variables` (bin "variables" test) due to 1 previous error
