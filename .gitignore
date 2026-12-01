@@ -1,2 +1,5 @@
 variables/target/
 controlflow/target/
+FunctionsAndMethods/target/
+PatternsAndMatching/target/
+Ownership/target/
