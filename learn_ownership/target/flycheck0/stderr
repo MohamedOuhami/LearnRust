@@ -1,0 +1,4 @@
+    Checking learn_ownership v0.1.0 (/home/void/Documents/Learning/LearnRust/learn_ownership)
+error: could not compile `learn_ownership` (bin "learn_ownership" test) due to 1 previous error; 1 warning emitted
+warning: build failed, waiting for other jobs to finish...
+error: could not compile `learn_ownership` (bin "learn_ownership") due to 1 previous error; 1 warning emitted
