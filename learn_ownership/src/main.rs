@@ -137,7 +137,7 @@ fn main() {
     //
     // Slicing can also be done on other types
     let a = [1, 2, 3, 4];
-    let b = a[..3];
+    let b = &a[..3];
 }
 
 fn good_first_word(s: &str) -> &str {
